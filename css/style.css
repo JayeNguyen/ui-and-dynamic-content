@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Manrope:wght@200..800&display=swap');
+
+:root {
+    --primary-color: #14B8A6;
+    --secondary-color: #FFFFFF;
+    --accent-color: #005345;
+
+    --heading-font: "Archivo", sans-serif;
+    --body-font: "Manrope", sans-serif;
+}
+
+* {
+    font-family: var(--body-font);
+    color: var(--accent-color);
+    font-size: 1rem;
+}
+
+body {
+    background-color: var(--primary-color);
+    margin: auto;
+    margin-top: 1.5rem;
+    max-width: 45rem;
+}
+
+header{
+    text-align: center;
+}
+
+.main {
+    background-color: var(--secondary-color);
+    border-radius: 1.5rem;
+    padding: 3rem;
+
+    h1 {
+        font-family: var(--heading-font);
+        font-size: 2rem;
+    }
+}
+
+img {
+    width: 33%;
+}
+
+#widget p{
+    text-align: center;
+}
+
+input, button {
+    width: 100%;
+    padding: 1rem;
+    margin: 0.5rem 0;
+    display: inline-block;
+    border: 2px solid var(--accent-color);
+    border-radius: 1rem;
+    box-sizing: border-box;
+}
+
+button{
+    border: none;
+    background-color: var(--accent-color);
+    color: var(--secondary-color);
+    transition: background-color 0.25s;
+}
+
+input[type="submit"]:hover{
+    background-color: var(--primary-color);
+    cursor: pointer;
+}
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.fa {
+    width: 1rem;
+    padding: 1rem;
+    border-radius: 50%;
+    text-align: center;
+    text-decoration: none;
+    color: var(--secondary-color);
+    background-color: var(--accent-color);
+    transition: background-color 0.25s;
+}
+
+.fa:hover{
+    background-color: var(--primary-color);
+    cursor: pointer;
+}
